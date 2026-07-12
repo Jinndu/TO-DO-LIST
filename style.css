@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: sans-serif;
+    font-size: 14px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 10%; 
+    background: linear-gradient(to right, rgb(159, 23, 174), rgb(90, 0, 128));
+    background-position: center;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+}
+.card{
+    padding: 20px 30px;
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: whitesmoke;
+    object-fit: contain;
+}
+.logo h3{
+    font-size: 1.5rem;
+}
+.add-task{
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    position: relative;
+}
+.add-task input{
+    flex: 1;
+    outline: none;
+    min-width: 10px;
+    border: none;
+    border-radius: 30px;
+    background-color: rgb(212, 211, 211);
+    padding: 0px 110px 0 20px;
+    color: #444644;
+}
+.add-task button{
+    position: absolute;
+    height: 100%;
+    right: 0;
+    width: 100px;
+    outline: none;
+    border: none;
+    background-color: #de6a0c;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+.task-list{
+    margin-top: 10px;
+    list-style: none;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    cursor: pointer;
+}
+.task-item{
+    padding: 0 40px;
+    height: 40px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 20px;
+    position: relative;
+    cursor: pointer;
+}
+span{
+    position: absolute;
+    border: 1px solid;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    top: 25%;
+}
+.status-box{
+    left:10px
+}
+/* .check{
+    background: white;
+    left: 10px;
+} */
+.check-list{
+    text-decoration: line-through;
+    color: #797b79;
+}
+.uncheck{
+    background-color: #de6a0c;
+    left: 10px
+}
+.delete{
+    right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10px;
+    cursor: pointer;
+    z-index: 9999;
+}
+.error{
+    display: none;
+    color: #f34429;
+    font-size: .7rem;
+    position: absolute;
+    bottom: -15px;
+    opacity: 0;
+    transform: translateY(-40px);
+    animation: errorMessage .5s ease-in-out forwards ;
+}
+@keyframes errorMessage {
+    from{}
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+@media (max-width: 680px) {
+    body{
+        display: flex;
+        justify-content: center;
+    }
+    .card{
+        width: 90%;
+        max-width: none;
+    }
+}
