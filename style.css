@@ -41,6 +41,7 @@ body{
     flex: 1;
     outline: none;
     min-width: 10px;
+    font-size: 18px;
     border: none;
     border-radius: 30px;
     background-color: rgb(212, 211, 211);
